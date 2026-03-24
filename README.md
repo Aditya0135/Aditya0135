@@ -13,8 +13,8 @@ I’m a Master’s student in **Data Science** at **Universität Bielefeld**, wi
 ---
 
 ## Showcasing Projects
-- **Berlin House Price Prediction** – Developed a full ML pipeline to predict housing prices in Berlin using real-world data. Implemented **feature engineering, model training, and validation**, and deployed the project using **Flask, Docker, and AWS**.  
-- **Sentiment Analyzer** – Built a **web scraping and NLP application** to analyze product reviews. Extracted data using **BeautifulSoup**, performed **sentiment analysis**, and deployed an interactive Flask app for real-time results.
+- **Berlin House Price Prediction** – Developed a full ML pipeline to predict housing prices in Berlin using data from immoscout24. Implemented **feature engineering, model training, and validation**, and deployed the project using **Flask, Docker, and AWS**.  
+- **Sentiment Analyzer** – Built a **web scraping and NLP application** to analyze product reviews for an E-commerce website Flipkart. Extracted data using **BeautifulSoup**, performed **sentiment analysis**, and deployed an interactive Flask app for real-time results.
 
 ---
 
