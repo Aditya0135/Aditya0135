@@ -19,9 +19,9 @@ I’m a Master’s student in **Data Science** at **Universität Bielefeld**, wi
 ---
 
 ## Tools & Tech
-**Python, R, SQL | Flask, React, Node.js | Pandas, NumPy, scikit-learn, TensorFlow, Hugging Face, OpenCV | RAG, LangChain | Docker, AWS | Tableau, Plotly, Streamlit**
+**Python, R, SQL | Flask, React, Node.js | Pandas, NumPy, scikit-learn | Deep Learning, TensorFlow, Hugging Face, OpenCV | RAG, LangChain | Docker, AWS | Tableau, Plotly, Streamlit**
 
 ---
 
 ✨ **In a Nutshell**  
-Aditya = ML enthusiast + full-stack tinkerer + data-driven problem solver. I turn ideas into practical, production-ready solutions while exploring new tech every day.
+I'm = ML enthusiast + full-stack tinkerer + data-driven problem solver. I turn ideas into practical, production-ready solutions while exploring new tech every day.
