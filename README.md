@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hey, I’m Aditya 👋
 
-<!--
-**Aditya0135/Aditya0135** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Master’s student in **Data Science** at **Universität Bielefeld**, with a **BE in Computer Engineering** from **GTU, India**. I’m passionate about building **data-driven solutions**, exploring **ML, regression models, NLP**, and **full-stack applications**. I enjoy turning ideas into practical projects and deploying them in **production-ready environments**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I’m up to
+- Building **ML pipelines**, **regression models**, and **data-driven apps**  
+- Working on **web scraping, NLP**, and **predictive modeling**  
+- Developing **full-stack applications** using Flask, React, and Node.js  
+- Deploying projects with **Docker** and **AWS**
+
+---
+
+## Showcasing Projects
+- **Berlin House Price Prediction** – Developed a full ML pipeline to predict housing prices in Berlin using real-world data. Implemented **feature engineering, model training, and validation**, and deployed the project using **Flask, Docker, and AWS**.  
+- **Sentiment Analyzer** – Built a **web scraping and NLP application** to analyze product reviews. Extracted data using **BeautifulSoup**, performed **sentiment analysis**, and deployed an interactive Flask app for real-time results.
+
+---
+
+## Tools & Tech
+**Python, R, SQL | Flask, React, Node.js | Pandas, NumPy, scikit-learn, TensorFlow, Hugging Face, OpenCV | RAG, LangChain | Docker, AWS | Tableau, Plotly, Streamlit**
+
+---
+
+✨ **In a Nutshell**  
+Aditya = ML enthusiast + full-stack tinkerer + data-driven problem solver. I turn ideas into practical, production-ready solutions while exploring new tech every day.
